@@ -5,7 +5,7 @@
 The full source code of my products is private. If you'd like to see it, email me at
 [yufan@shiptolive.com](mailto:yufan@shiptolive.com) and I can give you access.
 
-**Engineering leader and full-stack engineer, 25 years building and running production software.** Former CTO.
+**Engineering leader and full-stack engineer, 21 years building and running production software.** Former CTO.
 I now put **AI agents, RAG pipelines and automations** into the databases, back offices and workflows that businesses
 already run. I ship end to end: architecture, back end, mobile, deployment and search visibility.
 
